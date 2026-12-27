@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{de1a09be-2a31-5c90-a2b8-0005f952dad9}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukpa_ua_airfields_recreation_gazebo_wooden_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

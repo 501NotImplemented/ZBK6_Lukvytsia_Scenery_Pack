@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{06e85243-9211-511e-86fd-37ce61e8032f}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukpa_lukv_farmhouse_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

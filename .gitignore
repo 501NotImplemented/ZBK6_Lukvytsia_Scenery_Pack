@@ -1,0 +1,9 @@
+_build/
+Packages/
+PackagesMetadata/
+_PackageInt/
+_PackageCache/
+*.xml.user
+_build.log
+*.zip
+*.bak.xml

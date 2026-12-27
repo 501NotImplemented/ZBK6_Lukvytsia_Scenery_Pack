@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{d5d65b5f-63e0-52df-af93-4b2bfc5e7db7}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukpa_lukv_hangar_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>
