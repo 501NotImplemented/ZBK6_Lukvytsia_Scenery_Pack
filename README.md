@@ -86,6 +86,8 @@ The MSFS version is generated from the X-Plane one, so the layout is the same. S
 | Gazebo of the standard X-Plane library | A similar, smaller gazebo from UA_Airfields_Library in the same place |
 | Position from Esri imagery | The whole layout is moved 3.9 m east and 5.5 m south, to match the MSFS imagery |
 | Elevation 1793 ft | 1828.3 ft, to match the MSFS terrain |
+| Grass surface at the two stands | The natural MSFS grass |
+| Open ground under the clubhouse veranda | A paved floor |
 
 Not carried over: a sun lounger and the tracks in the grass. There are no taxi routes for AI and ATC in either version.
 

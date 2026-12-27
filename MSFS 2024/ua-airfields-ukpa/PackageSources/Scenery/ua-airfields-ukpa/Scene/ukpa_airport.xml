@@ -9,20 +9,6 @@
 			<Lights edge="NONE" center="NONE"/>
 		</Runway>
 		<Aprons>
-			<Apron displayName="New Taxiway 2" surface="GRASS" drawSurface="TRUE" drawDetail="TRUE">
-				<Vertex lat="48.75619091" lon="24.27411092"/>
-				<Vertex lat="48.75619355" lon="24.27411158"/>
-				<Vertex lat="48.75609117" lon="24.27504725"/>
-				<Vertex lat="48.75637863" lon="24.27511272"/>
-				<Vertex lat="48.75646060" lon="24.27417413"/>
-				<Vertex lat="48.75619101" lon="24.27411009"/>
-			</Apron>
-			<Apron displayName="New Taxiway 3" surface="GRASS" drawSurface="TRUE" drawDetail="TRUE">
-				<Vertex lat="48.75603301" lon="24.27557872"/>
-				<Vertex lat="48.75594991" lon="24.27633820"/>
-				<Vertex lat="48.75637374" lon="24.27606711"/>
-				<Vertex lat="48.75637035" lon="24.27551369"/>
-			</Apron>
 			<Apron displayName="floor" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" priority="5">
 				<Vertex lat="48.75538855" lon="24.27416469"/>
 				<Vertex lat="48.75538855" lon="24.27436942"/>
